@@ -1,0 +1,12 @@
+{
+  "slug": "cleveland-audit",
+  "nodeId": "cleveland-audit",
+  "title": "Cleveland spending audit",
+  "shortLabel": "Cleveland audit",
+  "question": "Where does Cleveland's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-cleveland-audit",
+  "benchmarkToolsSha": null
+}
